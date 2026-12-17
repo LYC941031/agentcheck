@@ -9,11 +9,11 @@
 ## 用法
 
 ```bash
-npx agentcheck            # 扫描当前目录，生成 agentcheck-report.md
-npx agentcheck ./my-repo  # 扫描指定目录
-npx agentcheck --json     # JSON 输出（CI 用）
-npx agentcheck --fail-on high   # 有 high 及以上问题时非零退出
-npx agentcheck mcp              # MCP server 模式（stdio），供代理调用
+npx @lyc941031/agentcheck            # 扫描当前目录，生成 agentcheck-report.md
+npx @lyc941031/agentcheck ./my-repo  # 扫描指定目录
+npx @lyc941031/agentcheck --json     # JSON 输出（CI 用）
+npx @lyc941031/agentcheck --fail-on high   # 有 high 及以上问题时非零退出
+npx @lyc941031/agentcheck mcp              # MCP server 模式（stdio），供代理调用
 ```
 
 ## MCP 模式
@@ -27,9 +27,9 @@ npx agentcheck mcp              # MCP server 模式（stdio），供代理调用
 | `scan_mcp_config` | MCP 配置权限扫描（配置文件或目录） |
 | `estimate_cost` | 常驻上下文成本估算（标注估算口径） |
 
-在支持 MCP 的代理里把 server 命令配成 `npx -y agentcheck mcp` 即可。
+在支持 MCP 的代理里把 server 命令配成 `npx -y @lyc941031/agentcheck mcp` 即可。
 
-Windows PowerShell 同样可用（`npx agentcheck`）。
+Windows PowerShell 同样可用（`npx @lyc941031/agentcheck`）。
 
 ## 查什么
 

@@ -1,5 +1,5 @@
 {
-  "name": "agentcheck",
+  "name": "@lyc941031/agentcheck",
   "mcpName": "io.github.LYC941031/agentcheck",
   "version": "0.2.0",
   "description": "代理落地体检 — scan agent skills, MCP permissions and resident context cost, get a checkup report (CLI + MCP server + skill). Local static scan, no network, no LLM.",
@@ -43,5 +43,8 @@
   "dependencies": {
     "@modelcontextprotocol/server": "^2.5.0",
     "zod": "^4.6.7"
+  },
+  "publishConfig": {
+    "access": "public"
   }
 }

@@ -1,1 +1,28 @@
-{"$schema":"https://static.modelcontextprotocol.io/schemas/2025-09-29/server.schema.json","description":"Agent config checkup: scan skills, MCP permissions and resident context cost, get a scored report. Local static scan, read-only, no network, no LLM.","name":"io.github.LYC941031/agentcheck","packages":[{"identifier":"agentcheck","registryType":"npm","runtimeArguments":[{"name":"mcp","type":"positional"}],"transport":{"type":"stdio"},"version":"0.2.0"}],"repository":{"source":"github","url":"https://github.com/LYC941031/agentcheck"},"title":"agentcheck","version":"0.2.0","websiteUrl":"https://github.com/LYC941031/agentcheck"}
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-09-29/server.schema.json",
+  "description": "Agent config checkup: scan skills, MCP permissions and resident context cost, get a scored report. Local static scan, read-only, no network, no LLM.",
+  "name": "io.github.LYC941031/agentcheck",
+  "packages": [
+    {
+      "identifier": "@lyc941031/agentcheck",
+      "registryType": "npm",
+      "runtimeArguments": [
+        {
+          "name": "mcp",
+          "type": "positional"
+        }
+      ],
+      "transport": {
+        "type": "stdio"
+      },
+      "version": "0.2.0"
+    }
+  ],
+  "repository": {
+    "source": "github",
+    "url": "https://github.com/LYC941031/agentcheck"
+  },
+  "title": "agentcheck",
+  "version": "0.2.0",
+  "websiteUrl": "https://github.com/LYC941031/agentcheck"
+}
