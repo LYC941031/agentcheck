@@ -1,0 +1,47 @@
+{
+  "name": "agentcheck",
+  "mcpName": "io.github.LYC941031/agentcheck",
+  "version": "0.2.0",
+  "description": "代理落地体检 — scan agent skills, MCP permissions and resident context cost, get a checkup report (CLI + MCP server + skill). Local static scan, no network, no LLM.",
+  "type": "module",
+  "license": "MIT",
+  "bin": {
+    "agentcheck": "dist/cli.js"
+  },
+  "exports": {
+    ".": "./dist/index.js"
+  },
+  "files": [
+    "dist",
+    "skills",
+    "examples",
+    "server.json",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "npm run build && node --test \"tests/*.test.mjs\"",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "ai-agent",
+    "mcp",
+    "skills",
+    "claude-code",
+    "codex",
+    "audit",
+    "security"
+  ],
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.7.0"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/server": "^2.5.0",
+    "zod": "^4.6.7"
+  }
+}

@@ -1,0 +1,4 @@
+node_modules/
+dist/
+agentcheck-report.md
+*.log
