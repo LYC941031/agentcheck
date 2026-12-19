@@ -1,6 +1,6 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-09-29/server.schema.json",
-  "description": "Agent config checkup: scan skills, MCP permissions and resident context cost, get a scored report. Local static scan, read-only, no network, no LLM.",
+  "description": "Scan agent skills and MCP configs for permissions and context cost; scored local report.",
   "name": "io.github.LYC941031/agentcheck",
   "packages": [
     {
@@ -8,8 +8,8 @@
       "registryType": "npm",
       "runtimeArguments": [
         {
-          "name": "mcp",
-          "type": "positional"
+          "type": "positional",
+          "value": "mcp"
         }
       ],
       "transport": {
